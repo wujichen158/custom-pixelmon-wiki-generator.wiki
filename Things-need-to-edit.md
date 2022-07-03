@@ -31,4 +31,11 @@ We can fill it like this:
 
 It's recommend to fill `None` when there're no forms for previous or next pixelmons.
 
-After that, the previous pixelmon of River Mantine will be the Eeveon in None form, and the next one will be the Mantyke in River form
+After that, the previous pixelmon of River Mantine will be the Eeveon in None form, and the next one will be the Mantyke in River form.
+
+# Custom moves
+
+For those datapacks with custom moves, there're 2 things need to be done:
+
+1. a
+2. b
