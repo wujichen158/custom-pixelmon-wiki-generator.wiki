@@ -38,7 +38,7 @@ After that, the previous pixelmon of River Mantine will be the Eeveon in None fo
 For those datapacks with custom moves, there're 2 things need to be done:
 
 1. Add your new moves to [this template](https://custom-pixelmon.fandom.com/wiki/Template:CustomMoveLevel%2B)
-* Either directly editing or contacting me to add your new moves to this template. It follows the following format:
+Either directly editing or contacting me to add your new moves to this template. It follows the following format:
 |`Move name`={{CustomMoveLevel|{{{1|1}}}|`Move name`|`type`|`damage category`|`power`|`acc`|`pp`}}`
 
 If your move isn't a `Status` move, you can also add `|{{#switch: {{{3}}}|bold|stab='''|italic=''|{{{3|}}}}}}}` after the `pp`.
@@ -50,6 +50,8 @@ e.g.1, For a custom electric physical move called Static Chomp in Blackout's dat
 
 e.g.2, For a custom water status move called Water Store created by me:
 `|Water Store={{CustomMoveLevel|{{{1|1}}}|Water Store|Water|Status|—|—|10}}`
+
+---
 
 2. Write your custom moves in anothor format
 
