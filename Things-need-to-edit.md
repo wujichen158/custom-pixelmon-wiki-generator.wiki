@@ -43,7 +43,7 @@ Either directly editing or contacting me to add your new moves to this template.
 
 |`Move name`={{CustomMoveLevel|{{{1|1}}}|`Move name`|`type`|`damage category`|`power`|`acc`|`pp`}}`
 
-If your move isn't a `Status` move, you can also add `|{{#switch: {{{3}}}|bold|stab='''|italic=''|{{{3|}}}}}}}` after the `pp`.
+If your move isn't a `Status` move, you can also add `|{{#switch: {{{3}}}|bold|stab='''|italic=''|{{{3|}}}}}}}` after the `pp` to apply the style of the same-type attack bonus.
 
 Additionally, for those moves have no power/acc, use `—` instead of minus(`-`) to fill the parameters.
 
